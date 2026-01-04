@@ -1,0 +1,47 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+
+# ------------------------
+# IDE / Editor
+# ------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------
+# OS Files
+# ------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------
+# Database Files / Logs
+# ------------------------
+*.db
+*.sqlite
+*.log
+*.sql
+
+# ------------------------
+# Jupyter / Notebook
+# ------------------------
+.ipynb_checkpoints
+
+# ------------------------
+# Virtual Environment
+# ------------------------
+/venv/
+/env/
+
+# ------------------------
+# Python Packagi
