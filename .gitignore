@@ -30,7 +30,6 @@ desktop.ini
 *.db
 *.sqlite
 *.log
-*.sql
 
 # ------------------------
 # Jupyter / Notebook
