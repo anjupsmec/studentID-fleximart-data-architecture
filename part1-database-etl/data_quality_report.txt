@@ -1,0 +1,14 @@
+Data Quality Report for customers
+--------------------------------------------------
+Number of rows: 26
+Missing values per column:
+customer_id          0
+first_name           0
+last_name            0
+email                5
+phone                0
+city                 0
+registration_date    0
+dtype: int64
+Duplicated rows: 1
+
